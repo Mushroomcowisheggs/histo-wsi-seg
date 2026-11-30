@@ -1,0 +1,23 @@
+# Histological Whole-Slide Image Segmentation Pipeline (histo-wsi-seg)
+project:
+  name: "Histological Whole-Slide Image Segmentation Pipeline"
+  short_name: "histo-wsi-seg"
+
+server:
+  host: "127.0.0.1"
+  port: 7890
+  open_browser: true
+
+engines:
+  pipeline_root: "."
+  python_executable: "python"
+
+datasets:
+  default_dir: "workspace/data"
+
+workspace:
+  root: "workspace"
+  runs_dir: "workspace/runs"
+  models_dir: "workspace/models"
+  outputs_dir: "workspace/outputs"
+  recipes_dir: "recipes"

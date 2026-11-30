@@ -1,0 +1,67 @@
+< task_profiles.multilabel_microvascular.name >
+微血管多标签分割
+
+< task_profiles.multilabel_microvascular.description >
+组织病理微血管结构多标签分割预设。
+
+< task_profiles.multilabel_microvascular.class.1 >
+小动脉管腔
+
+< task_profiles.multilabel_microvascular.class.2 >
+小动脉中膜
+
+< task_profiles.multilabel_microvascular.class.3 >
+小动脉外膜
+
+< task_profiles.multilabel_microvascular.class.4 >
+小静脉管腔
+
+< task_profiles.multilabel_microvascular.class.5 >
+小静脉管壁
+
+< task_profiles.multilabel_microvascular.class.6 >
+毛细血管管腔
+
+< task_profiles.multilabel_microvascular.class.7 >
+毛细血管管壁
+
+< task_profiles.multilabel_microvascular.class.8 >
+免疫细胞
+
+< task_profiles.multilabel_microvascular.class.9 >
+神经干
+
+< task_profiles.multiclass_hepatic_vessel.name >
+肝脏血管结构分割 (多分类)
+
+< task_profiles.multiclass_hepatic_vessel.description >
+全切片肝脏血管结构分割（背景、门静脉、中央静脉、肝动脉、胆管）。
+
+< task_profiles.multiclass_hepatic_vessel.class.0 >
+背景
+
+< task_profiles.multiclass_hepatic_vessel.class.1 >
+门静脉
+
+< task_profiles.multiclass_hepatic_vessel.class.2 >
+中央静脉
+
+< task_profiles.multiclass_hepatic_vessel.class.3 >
+肝动脉
+
+< task_profiles.multiclass_hepatic_vessel.class.4 >
+胆管
+
+< task_profiles.binary_hepatic_lobule.name >
+肝小叶边界分割 (二分类)
+
+< task_profiles.binary_hepatic_lobule.description >
+全切片肝小叶边界分割与形态学定量分析。
+
+< task_profiles.binary_hepatic_lobule.class.0 >
+背景
+
+< task_profiles.binary_hepatic_lobule.class.1 >
+肝小叶
+
+[EOF]

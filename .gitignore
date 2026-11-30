@@ -1,0 +1,47 @@
+# Strict whitelist
+# Ignore everything by default
+*
+
+# Root-level tracked files (explicit only)
+!/.gitignore
+!/LICENSE
+!/README.md
+!/app.py
+!/config.yaml
+!/package.json
+!/requirements.txt
+!/start.mjs
+
+# Backend Python source
+!/backend/
+!/backend/**/
+!/backend/**/*.py
+/backend/**/__pycache__/
+
+# Frontend static assets
+!/frontend/
+!/frontend/index.html
+!/frontend/css/
+!/frontend/css/**/
+!/frontend/css/**/*.css
+!/frontend/js/
+!/frontend/js/**/
+!/frontend/js/**/*.js
+
+# i18n definitions
+!/define/
+!/define/*/
+!/define/*/*.txt
+
+# Recipes directory (placeholder only; track specific recipes explicitly if needed)
+!/recipes/
+!/recipes/.gitkeep
+
+# Workspace runtime directories (placeholders only; never track runtime files)
+!/workspace/
+!/workspace/models/
+!/workspace/models/.gitkeep
+!/workspace/outputs/
+!/workspace/outputs/.gitkeep
+!/workspace/runs/
+!/workspace/runs/.gitkeep

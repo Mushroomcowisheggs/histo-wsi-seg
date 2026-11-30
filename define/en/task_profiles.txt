@@ -1,0 +1,67 @@
+< task_profiles.multilabel_microvascular.name >
+Microvascular Segmentation (Multilabel)
+
+< task_profiles.multilabel_microvascular.description >
+Multilabel histological microvascular structure segmentation preset.
+
+< task_profiles.multilabel_microvascular.class.1 >
+Arteriole lumen
+
+< task_profiles.multilabel_microvascular.class.2 >
+Arteriole media
+
+< task_profiles.multilabel_microvascular.class.3 >
+Arteriole adventitia
+
+< task_profiles.multilabel_microvascular.class.4 >
+Venule lumen
+
+< task_profiles.multilabel_microvascular.class.5 >
+Venule wall
+
+< task_profiles.multilabel_microvascular.class.6 >
+Capillary lumen
+
+< task_profiles.multilabel_microvascular.class.7 >
+Capillary wall
+
+< task_profiles.multilabel_microvascular.class.8 >
+Immune cells
+
+< task_profiles.multilabel_microvascular.class.9 >
+Nerve trunks
+
+< task_profiles.multiclass_hepatic_vessel.name >
+Hepatic Vessel Segmentation (Multiclass)
+
+< task_profiles.multiclass_hepatic_vessel.description >
+Whole-slide hepatic vascular structure segmentation (Background, Portal vein, Central vein, Artery, Bile duct).
+
+< task_profiles.multiclass_hepatic_vessel.class.0 >
+Background
+
+< task_profiles.multiclass_hepatic_vessel.class.1 >
+Portal vein
+
+< task_profiles.multiclass_hepatic_vessel.class.2 >
+Central vein
+
+< task_profiles.multiclass_hepatic_vessel.class.3 >
+Artery
+
+< task_profiles.multiclass_hepatic_vessel.class.4 >
+Bile duct
+
+< task_profiles.binary_hepatic_lobule.name >
+Hepatic Lobule Segmentation (Binary)
+
+< task_profiles.binary_hepatic_lobule.description >
+Whole-slide hepatic lobule boundary segmentation and morphometric analysis.
+
+< task_profiles.binary_hepatic_lobule.class.0 >
+Background
+
+< task_profiles.binary_hepatic_lobule.class.1 >
+Lobule
+
+[EOF]

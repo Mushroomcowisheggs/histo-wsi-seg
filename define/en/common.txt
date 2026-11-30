@@ -1,0 +1,85 @@
+< common.close >
+Close
+
+< common.cancel >
+Cancel
+
+< common.confirm >
+Confirm
+
+< common.refresh >
+Refresh
+
+< common.copy >
+Copy
+
+< common.clear >
+Clear
+
+< common.delete >
+Delete
+
+< common.load >
+Load
+
+< common.download >
+Download
+
+< common.download_original >
+Download File
+
+< common.copy_content >
+Copy Content
+
+< common.preview >
+Preview
+
+< common.dir >
+Folder
+
+< common.not_selected >
+Not selected
+
+< common.copied >
+Copied to clipboard
+
+< common.copy_failed >
+Copy failed: {msg}
+
+< common.read_file_failed >
+Failed to read file ({status})
+
+< status.idle >
+Idle
+
+< status.queued >
+Queued
+
+< status.running >
+Running
+
+< status.succeeded >
+Completed
+
+< status.completed >
+Completed
+
+< status.done >
+Completed
+
+< status.failed >
+Failed
+
+< status.error >
+Error
+
+< status.stopped >
+Stopped
+
+< status.cancelled >
+Cancelled
+
+< status.unknown >
+Unknown
+
+[EOF]

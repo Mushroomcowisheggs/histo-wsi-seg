@@ -1,0 +1,16 @@
+{
+  "name": "histo-wsi-seg",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Histological Whole-Slide Image Segmentation Pipeline (histo-wsi-seg) WebUI launcher",
+  "scripts": {
+    "start": "node start.mjs",
+    "dev": "node start.mjs --reload",
+    "start:headless": "node start.mjs --no-browser",
+    "check": "node start.mjs --check"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

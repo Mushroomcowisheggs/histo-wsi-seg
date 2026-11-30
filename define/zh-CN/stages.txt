@@ -1,0 +1,25 @@
+< stages.stage_0_data.title >
+0-数据准备
+
+< stages.stage_0_data.description >
+WSI 标注转换、切片/图像块生成、掩膜栅格化与交叉验证划分。
+
+< stages.stage_1_train.title >
+1-模型实验与训练
+
+< stages.stage_1_train.description >
+训练与调优面向组织病理全切片图像分析的分割模型。
+
+< stages.stage_2_infer.title >
+2-推理与WSI产线
+
+< stages.stage_2_infer.description >
+执行批量/图像块推理、掩膜融合、叠加渲染、全切片拼接与后处理。
+
+< stages.stage_3_eval.title >
+3-评估、分析与工具
+
+< stages.stage_3_eval.description >
+定量验证、结果汇总、指标绘图、形态学分析与可视化工具。
+
+[EOF]

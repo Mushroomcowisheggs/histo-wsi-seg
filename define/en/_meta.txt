@@ -1,0 +1,10 @@
+< LOCALE_CODE >
+en
+
+< LOCALE_NAME >
+English
+
+< LOCALE_ALIASES >
+en-US, en-GB
+
+[EOF]

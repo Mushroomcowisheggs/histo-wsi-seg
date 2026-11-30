@@ -1,0 +1,82 @@
+< app.subtitle >
+组织病理全切片分割实验与产线工作台
+
+< header.running_pill_title >
+点击查看运行中或最近任务
+
+< header.running_idle >
+空闲 · 0 个运行中任务
+
+< header.running_single >
+运行中 · {label}
+
+< header.running_multi >
+运行中 · {count} 个任务
+
+< header.task_fallback >
+任务
+
+< header.lang_label >
+语言
+
+< header.exp_name >
+实验 / 任务名
+
+< header.python_exe >
+Python 可执行文件
+
+< header.browse >
+浏览
+
+< header.browse_ellipsis >
+浏览...
+
+< header.browse_python_title >
+浏览 Python 可执行文件
+
+< header.wandb_mode >
+WANDB_MODE
+
+< header.task_profile >
+任务预设
+
+< header.task_profile_placeholder >
+-- 选择任务预设 --
+
+< header.recipe >
+Recipe 配方
+
+< header.recipe_placeholder >
+-- 选择已保存 Recipe --
+
+< header.recipe_load >
+加载
+
+< header.recipe_load_title >
+加载选中配方到表单
+
+< header.recipe_modal >
+保存 / YAML
+
+< header.recipe_modal_title >
+保存、管理或导出 YAML 配方
+
+< nav.stages_aria >
+流程阶段
+
+< bootstrap.loading >
+正在加载管线定义、模型目录与系统配置...
+
+< bootstrap.error_title >
+无法连接到后端服务
+
+< bootstrap.retry >
+重试连接
+
+< profile.toast_applied >
+已应用任务预设: {name}
+
+< python.picker_title >
+选择 Python 可执行文件
+
+[EOF]

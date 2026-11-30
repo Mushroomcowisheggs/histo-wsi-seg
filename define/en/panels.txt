@@ -1,0 +1,271 @@
+< fs.title >
+Select File or Directory
+
+< fs.up >
+↑ Up
+
+< fs.path_placeholder >
+Enter absolute or relative path and press Enter
+
+< fs.go >
+Go
+
+< fs.use_current >
+Use Current Directory
+
+< fs.confirm >
+Confirm Selection
+
+< fs.loading >
+Reading directory...
+
+< fs.empty >
+Directory is empty
+
+< fs.read_failed >
+Failed to read directory: {msg}
+
+< fs.hint_dir >
+Tip: Double-click a folder to enter; click "Use Current Directory" or select a folder and confirm.
+
+< fs.hint_file >
+Tip: Double-click a folder to enter; click a file and confirm, or double-click a file directly.
+
+< fs.hint_any >
+Tip: Double-click a folder to enter; select any file or folder.
+
+< recipe.modal_title >
+Recipe Manager & YAML Export
+
+< recipe.name_label >
+Recipe Name
+
+< recipe.name_placeholder >
+e.g. microvascular_unet_baseline.yaml
+
+< recipe.save_btn >
+Save to recipes/
+
+< recipe.yaml_label >
+YAML / Config Snapshot (editable, copyable, downloadable)
+
+< recipe.refresh_snapshot >
+Regenerate from Forms
+
+< recipe.download_yaml >
+Download .yaml
+
+< recipe.saved_list_label >
+Saved Recipes
+
+< recipe.empty_list >
+No saved recipes yet
+
+< recipe.toast_select_first >
+Please select a recipe first
+
+< recipe.toast_loaded >
+Loaded recipe: {name}
+
+< recipe.toast_opened_snapshot >
+Opened recipe snapshot: {name}
+
+< recipe.toast_load_failed >
+Failed to load recipe: {msg}
+
+< recipe.toast_deleted >
+Deleted recipe: {name}
+
+< recipe.toast_delete_failed >
+Delete failed: {msg}
+
+< recipe.toast_copied_yaml >
+YAML recipe copied
+
+< recipe.status_regenerated >
+Regenerated YAML snapshot from current forms
+
+< recipe.status_enter_name >
+Please enter a recipe name
+
+< recipe.status_saved >
+Saved: {name}
+
+< recipe.toast_saved >
+Recipe saved: {name}
+
+< recipe.status_save_failed >
+Save failed: {msg}
+
+< recipe.toast_save_failed >
+Save failed: {msg}
+
+< viewer.run_log_title >
+Run Log · {target}
+
+< viewer.no_log >
+(no log output)
+
+< viewer.csv_empty >
+CSV file is empty
+
+< models.badge >
+Assets
+
+< models.title >
+Unified Model Asset Registry
+
+< models.click_to_load >
+Expand to load
+
+< models.desc >
+Auto-discover workspace checkpoints (.ckpt / .pth / .pt), architecture/encoder metadata, and copy paths
+
+< models.filter_placeholder >
+Filter by name / arch / encoder / path...
+
+< models.refresh >
+Refresh Models
+
+< models.initial_hint >
+Expand to scan model weights...
+
+< models.scanning >
+Scanning model assets...
+
+< models.count >
+{count} model(s)
+
+< models.empty_none >
+No .ckpt, .pth, or .pt model files found in workspace
+
+< models.empty_filtered >
+No matching models
+
+< models.col_engine >
+Format
+
+< models.col_name >
+Model / Checkpoint
+
+< models.col_meta >
+Arch / Encoder / Config
+
+< models.col_size >
+Size
+
+< models.col_path >
+Path
+
+< models.col_actions >
+Actions
+
+< models.copy_path >
+Copy Path
+
+< models.copied_path >
+Model path copied
+
+< models.load_failed >
+Failed to load models: {msg}
+
+< outputs.badge >
+Outputs
+
+< outputs.title >
+Output Directory & Image / CSV Preview
+
+< outputs.desc >
+Browse segmentation outputs with inline image thumbnails/lightbox (PNG/JPG/TIF/GIF) and CSV tables
+
+< outputs.path_placeholder >
+Output directory path
+
+< outputs.go >
+Refresh / Go
+
+< outputs.initial_hint >
+Expand to load output directory...
+
+< outputs.thumbs_label >
+Image Thumbnails (click to zoom)
+
+< outputs.close_preview >
+Close Preview
+
+< outputs.loading_file >
+Loading file contents...
+
+< outputs.truncated >
+... (truncated; download full file to view all)
+
+< outputs.copied_path >
+File path copied
+
+< history.badge >
+Logs
+
+< history.title >
+Run History
+
+< history.click_to_load >
+Expand to load
+
+< history.desc >
+Inspect status, exit codes, and full logs for all historical steps and pipeline chains
+
+< history.hint >
+Click "View Log" on any row to inspect full terminal output
+
+< history.refresh >
+Refresh History
+
+< history.initial_hint >
+Expand to load run history...
+
+< history.loading >
+Loading run history...
+
+< history.count >
+{count} record(s)
+
+< history.empty >
+No run history yet
+
+< history.col_id >
+Run ID
+
+< history.col_step >
+Step / Chain
+
+< history.col_status >
+Status
+
+< history.col_started >
+Started At
+
+< history.col_rc >
+Exit Code
+
+< history.col_actions >
+Actions
+
+< history.view_log >
+View Log
+
+< history.stop >
+Stop
+
+< history.read_log_failed >
+Failed to read log: {msg}
+
+< history.stop_sent >
+Stop signal sent: {id}
+
+< history.stop_failed >
+Failed to stop: {msg}
+
+< history.load_failed >
+Failed to load run history: {msg}
+
+[EOF]

@@ -1,0 +1,25 @@
+< stages.stage_0_data.title >
+0-Data Preparation
+
+< stages.stage_0_data.description >
+WSI annotation conversion, tiling/patch generation, mask rasterization, and CV splitting.
+
+< stages.stage_1_train.title >
+1-Model Training & Experiments
+
+< stages.stage_1_train.description >
+Train and tune segmentation models for histological whole-slide image analysis.
+
+< stages.stage_2_infer.title >
+2-Inference & WSI Pipeline
+
+< stages.stage_2_infer.description >
+Run batch/patch inference, mask blending, overlay rendering, full-WSI stitching, and post-processing.
+
+< stages.stage_3_eval.title >
+3-Evaluation, Analysis & Tools
+
+< stages.stage_3_eval.description >
+Quantitative validation, result aggregation, metric plots, morphometric analysis, and visualization tools.
+
+[EOF]

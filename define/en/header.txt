@@ -1,0 +1,82 @@
+< app.subtitle >
+Histological Whole-Slide Image Segmentation Workbench
+
+< header.running_pill_title >
+Click to view running or recent tasks
+
+< header.running_idle >
+Idle · 0 running tasks
+
+< header.running_single >
+Running · {label}
+
+< header.running_multi >
+Running · {count} tasks
+
+< header.task_fallback >
+Task
+
+< header.lang_label >
+Language
+
+< header.exp_name >
+Experiment / Run Name
+
+< header.python_exe >
+Python Executable
+
+< header.browse >
+Browse
+
+< header.browse_ellipsis >
+Browse...
+
+< header.browse_python_title >
+Browse Python executable
+
+< header.wandb_mode >
+WANDB_MODE
+
+< header.task_profile >
+Task Profile
+
+< header.task_profile_placeholder >
+-- Select Task Profile --
+
+< header.recipe >
+Recipe
+
+< header.recipe_placeholder >
+-- Select Saved Recipe --
+
+< header.recipe_load >
+Load
+
+< header.recipe_load_title >
+Load selected recipe into forms
+
+< header.recipe_modal >
+Save / YAML
+
+< header.recipe_modal_title >
+Save, manage, or export YAML recipes
+
+< nav.stages_aria >
+Pipeline Stages
+
+< bootstrap.loading >
+Loading pipeline definitions, model catalog, and configuration...
+
+< bootstrap.error_title >
+Unable to connect to backend server
+
+< bootstrap.retry >
+Retry
+
+< profile.toast_applied >
+Applied task profile: {name}
+
+< python.picker_title >
+Select Python Executable
+
+[EOF]

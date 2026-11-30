@@ -1,0 +1,173 @@
+< stage.intro_fallback >
+当前阶段包含 {count} 个可执行步骤
+
+< stage.expand_all >
+全部展开
+
+< stage.collapse_all >
+全部折叠
+
+< stage.empty_steps >
+该阶段暂无可执行步骤。
+
+< step.advanced_title >
+高级参数与代码透传
+
+< step.advanced_meta_count >
+{count} 项高级参数 · 
+
+< step.advanced_meta_suffix >
+CLI / Env / 等价命令与 YAML 快照
+
+< step.extra_args_label >
+附加 CLI / Hydra 参数 (extra_args)
+
+< step.extra_args_placeholder >
+例如: ++trainer.max_epochs=50 --num_workers 4
+
+< step.extra_args_help >
+直接透传到目标脚本命令行末尾，完全保留代码级自由度
+
+< step.env_label >
+环境变量 (JSON / KEY=VALUE)
+
+< step.env_placeholder >
+CUDA_VISIBLE_DEVICES=0
+或 {"CUDA_VISIBLE_DEVICES": "0"}
+
+< step.env_help >
+支持每行 KEY=VALUE 或标准 JSON 对象
+
+< step.preview_title >
+等价命令 & YAML 快照
+
+< step.preview_copy_cmd >
+复制命令
+
+< step.preview_copy_yaml >
+复制 YAML
+
+< step.preview_initial >
+展开此抽屉后自动生成等价执行命令...
+
+< step.preview_loading >
+正在生成命令预览...
+
+< step.preview_empty >
+(空命令)
+
+< step.preview_failed >
+预览失败: {msg}
+
+< step.copied_cmd >
+已复制等价命令
+
+< step.copied_yaml >
+已复制 YAML 快照
+
+< step.no_yaml >
+当前步骤无额外 YAML 快照
+
+< step.run >
+▶ 运行此步骤
+
+< step.stop >
+⏹ 停止
+
+< step.terminal_title >
+▸ 实时终端日志
+
+< step.terminal_not_run >
+未运行
+
+< step.terminal_waiting >
+等待启动...
+
+< step.terminal_copy >
+复制日志
+
+< step.terminal_copied >
+已复制终端日志
+
+< step.log_submitting >
+[WebUI] 正在提交执行请求...
+
+< step.log_stopping >
+[WebUI] 已发送停止信号...
+
+< step.log_finished >
+[WebUI] 任务结束: {status}{rc}
+
+< step.log_sse_disconnected >
+[WebUI] SSE 日志流已断开，请在运行历史中确认状态。
+
+< step.log_start_failed >
+[WebUI] 启动失败: {msg}
+
+< step.toast_stop_failed >
+停止任务失败: {msg}
+
+< step.toast_start_failed >
+步骤启动失败: {msg}
+
+< chain.badge >
+串联
+
+< chain.title >
+一键串联产线
+
+< chain.preset_count >
+{count} 条预设产线
+
+< chain.desc >
+勾选需要串联执行的推理与后处理步骤，自动读取下方各步骤卡片中的当前参数顺序执行
+
+< chain.select_label >
+选择串联产线：
+
+< chain.jump_step >
+定位参数
+
+< chain.run >
+▶ 运行串联产线
+
+< chain.stop >
+⏹ 停止串联
+
+< chain.terminal_title >
+▸ 串联产线实时日志
+
+< chain.log_starting >
+[WebUI] 启动串联产线 ({count} 步)...
+
+< chain.log_stopping >
+[WebUI] 已发送串联产线停止信号...
+
+< chain.log_finished >
+[WebUI] 串联产线结束: {status}{rc}
+
+< chain.log_sse_disconnected >
+[WebUI] SSE 日志流已断开。
+
+< chain.copied_log >
+已复制串联日志
+
+< chain.toast_select_one >
+请至少勾选一个步骤
+
+< chain.toast_stop_failed >
+停止失败: {msg}
+
+< chain.toast_start_failed >
+串联启动失败: {msg}
+
+< chain.pill_prefix >
+串联: {label}
+
+< schema.browse_title >
+浏览服务器文件或目录
+
+< schema.select_field >
+选择 {label}
+
+[EOF]

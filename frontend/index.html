@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>histo-wsi-seg — Histological Whole-Slide Image Segmentation Pipeline</title>
+  <link rel="stylesheet" href="/css/app.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Compact Shared Header Strip -->
+    <header class="top-header" id="app-header">
+      <div class="header-row header-row-primary">
+        <div class="brand-block">
+          <div class="brand-mark" aria-hidden="true">WSI</div>
+          <div class="brand-text">
+            <h1 class="brand-title" id="project-title">histo-wsi-seg — Histological Whole-Slide Image Segmentation Pipeline</h1>
+            <p class="brand-subtitle" id="project-subtitle" data-i18n="app.subtitle">Histological Whole-Slide Image Segmentation Workbench</p>
+          </div>
+        </div>
+
+        <div class="header-status-group">
+          <select id="ctx-locale" class="input-sm lang-select" data-i18n-aria-label="header.lang_label" aria-label="Language">
+            <option value="en">English</option>
+          </select>
+          <button type="button" class="status-pill status-idle" id="running-task-pill" data-i18n-title="header.running_pill_title" title="Click to view running or recent tasks">
+            <span class="status-dot"></span>
+            <span id="running-task-label" data-i18n="header.running_idle">Idle · 0 running tasks</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="header-row header-row-controls">
+        <div class="ctx-group">
+          <label class="ctx-field">
+            <span class="ctx-label" data-i18n="header.exp_name">Experiment / Run Name</span>
+            <input type="text" id="ctx-exp-name" class="input-sm" placeholder="exp_default" value="exp_default" />
+          </label>
+
+          <label class="ctx-field ctx-field-wide">
+            <span class="ctx-label" data-i18n="header.python_exe">Python Executable</span>
+            <div class="input-with-btn">
+              <input type="text" id="ctx-python-exe" class="input-sm mono" placeholder="python" value="python" />
+              <button type="button" class="btn btn-xs btn-ghost" id="btn-browse-python" data-i18n="header.browse" data-i18n-title="header.browse_python_title" title="Browse Python executable">Browse</button>
+            </div>
+          </label>
+
+          <label class="ctx-field">
+            <span class="ctx-label" data-i18n="header.wandb_mode">WANDB_MODE</span>
+            <select id="ctx-wandb-mode" class="input-sm">
+              <option value="offline">offline</option>
+              <option value="disabled">disabled</option>
+              <option value="online">online</option>
+            </select>
+          </label>
+
+          <label class="ctx-field" id="task-profile-wrap" hidden>
+            <span class="ctx-label" data-i18n="header.task_profile">Task Profile</span>
+            <select id="ctx-task-profile" class="input-sm">
+              <option value="" data-i18n="header.task_profile_placeholder">-- Select Task Profile --</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="recipe-group">
+          <label class="ctx-field">
+            <span class="ctx-label" data-i18n="header.recipe">Recipe</span>
+            <div class="recipe-controls">
+              <select id="recipe-select" class="input-sm">
+                <option value="" data-i18n="header.recipe_placeholder">-- Select Saved Recipe --</option>
+              </select>
+              <button type="button" class="btn btn-sm btn-secondary" id="btn-recipe-load" data-i18n="header.recipe_load" data-i18n-title="header.recipe_load_title" title="Load selected recipe into forms">Load</button>
+              <button type="button" class="btn btn-sm btn-primary-outline" id="btn-recipe-modal" data-i18n="header.recipe_modal" data-i18n-title="header.recipe_modal_title" title="Save, manage, or export YAML recipes">Save / YAML</button>
+            </div>
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <!-- Top-Level Stage Tabs -->
+    <nav class="stage-tabs-bar" id="stage-tabs" role="tablist" data-i18n-aria-label="nav.stages_aria" aria-label="Pipeline Stages">
+      <!-- Populated dynamically by pipeline_ui.js -->
+    </nav>
+
+    <!-- Main Content Column -->
+    <main class="main-column" id="main-content">
+      <div class="loading-banner" id="bootstrap-loading">
+        <span class="spinner"></span>
+        <span data-i18n="bootstrap.loading">Loading pipeline definitions, model catalog, and configuration...</span>
+      </div>
+
+      <div class="error-banner" id="bootstrap-error" hidden>
+        <div class="error-banner-title" data-i18n="bootstrap.error_title">Unable to connect to backend server</div>
+        <div class="error-banner-msg" id="bootstrap-error-msg"></div>
+        <button type="button" class="btn btn-sm btn-secondary" id="btn-retry-bootstrap" data-i18n="bootstrap.retry">Retry</button>
+      </div>
+
+      <div id="stage-panels-container">
+        <!-- Active stage content: optional Chain card, vertical Accordion Step Cards, and Stage 3 inspection cards -->
+      </div>
+    </main>
+  </div>
+
+  <!-- Global Datalists Container (populated from /api/bootstrap catalog) -->
+  <div id="global-datalists" hidden></div>
+
+  <!-- Lightweight Modal: Directory / File Picker -->
+  <div class="modal-backdrop" id="fs-picker-modal" hidden role="dialog" aria-modal="true" aria-labelledby="fs-picker-title">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <h3 class="modal-title" id="fs-picker-title" data-i18n="fs.title">Select File or Directory</h3>
+        <button type="button" class="btn-icon" id="fs-picker-close" data-i18n-aria-label="common.close" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="fs-nav-bar">
+          <button type="button" class="btn btn-xs btn-secondary" id="fs-picker-up" data-i18n="fs.up">↑ Up</button>
+          <input type="text" id="fs-picker-path-input" class="input-sm mono fs-path-input" data-i18n-placeholder="fs.path_placeholder" placeholder="Enter absolute or relative path and press Enter" />
+          <button type="button" class="btn btn-xs btn-secondary" id="fs-picker-go" data-i18n="fs.go">Go</button>
+        </div>
+        <div class="fs-hint" id="fs-picker-hint"></div>
+        <div class="fs-list-container" id="fs-picker-list">
+          <!-- Directory entries rendered here -->
+        </div>
+      </div>
+      <div class="modal-footer">
+        <div class="fs-selected-preview mono" id="fs-picker-selected" data-i18n="common.not_selected">Not selected</div>
+        <div class="modal-footer-actions">
+          <button type="button" class="btn btn-sm btn-secondary" id="fs-picker-use-current" data-i18n="fs.use_current">Use Current Directory</button>
+          <button type="button" class="btn btn-sm btn-primary" id="fs-picker-confirm" data-i18n="fs.confirm">Confirm Selection</button>
+          <button type="button" class="btn btn-sm btn-ghost" id="fs-picker-cancel" data-i18n="common.cancel">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightweight Modal: Recipe Save / Export / Manage -->
+  <div class="modal-backdrop" id="recipe-modal" hidden role="dialog" aria-modal="true" aria-labelledby="recipe-modal-title">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <h3 class="modal-title" id="recipe-modal-title" data-i18n="recipe.modal_title">Recipe Manager & YAML Export</h3>
+        <button type="button" class="btn-icon" id="recipe-modal-close" data-i18n-aria-label="common.close" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="recipe-modal-grid">
+          <div class="form-row">
+            <label class="field-label" for="recipe-name-input" data-i18n="recipe.name_label">Recipe Name</label>
+            <div class="input-with-btn">
+              <input type="text" id="recipe-name-input" class="input-md" data-i18n-placeholder="recipe.name_placeholder" placeholder="e.g. microvascular_unet_baseline.yaml" />
+              <button type="button" class="btn btn-sm btn-primary" id="btn-recipe-save" data-i18n="recipe.save_btn">Save to recipes/</button>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="label-between">
+              <label class="field-label" for="recipe-yaml-editor" data-i18n="recipe.yaml_label">YAML / Config Snapshot (editable, copyable, downloadable)</label>
+              <div class="inline-actions">
+                <button type="button" class="btn btn-xs btn-secondary" id="btn-recipe-refresh-snapshot" data-i18n="recipe.refresh_snapshot">Regenerate from Forms</button>
+                <button type="button" class="btn btn-xs btn-secondary" id="btn-recipe-copy-yaml" data-i18n="common.copy">Copy</button>
+                <button type="button" class="btn btn-xs btn-secondary" id="btn-recipe-download-yaml" data-i18n="recipe.download_yaml">Download .yaml</button>
+              </div>
+            </div>
+            <textarea id="recipe-yaml-editor" class="code-textarea mono" rows="14" spellcheck="false"></textarea>
+          </div>
+
+          <div class="form-row">
+            <label class="field-label" data-i18n="recipe.saved_list_label">Saved Recipes</label>
+            <div class="saved-recipes-list" id="saved-recipes-list">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <span class="modal-status-msg" id="recipe-modal-status"></span>
+        <div class="modal-footer-actions">
+          <button type="button" class="btn btn-sm btn-ghost" id="recipe-modal-done" data-i18n="common.close">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightweight Modal: Image Lightbox & Run Log Viewer -->
+  <div class="modal-backdrop" id="viewer-modal" hidden role="dialog" aria-modal="true" aria-labelledby="viewer-modal-title">
+    <div class="modal-dialog modal-xl">
+      <div class="modal-header">
+        <h3 class="modal-title mono" id="viewer-modal-title" data-i18n="common.preview">Preview</h3>
+        <button type="button" class="btn-icon" id="viewer-modal-close" data-i18n-aria-label="common.close" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body viewer-modal-body" id="viewer-modal-body">
+        <!-- Dynamic image / csv / log content -->
+      </div>
+      <div class="modal-footer">
+        <span class="modal-status-msg mono" id="viewer-modal-meta"></span>
+        <div class="modal-footer-actions">
+          <button type="button" class="btn btn-sm btn-secondary" id="viewer-modal-copy" data-i18n="common.copy_content" hidden>Copy Content</button>
+          <a class="btn btn-sm btn-secondary" id="viewer-modal-download" href="#" download data-i18n="common.download_original" hidden>Download File</a>
+          <button type="button" class="btn btn-sm btn-ghost" id="viewer-modal-done" data-i18n="common.close">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,271 @@
+< fs.title >
+选择文件或目录
+
+< fs.up >
+↑ 上一级
+
+< fs.path_placeholder >
+输入绝对或相对路径后按回车
+
+< fs.go >
+前往
+
+< fs.use_current >
+使用当前目录
+
+< fs.confirm >
+确认选择
+
+< fs.loading >
+正在读取目录...
+
+< fs.empty >
+当前目录为空
+
+< fs.read_failed >
+读取失败: {msg}
+
+< fs.hint_dir >
+提示：双击目录进入，点击“使用当前目录”或选中目标目录后确认。
+
+< fs.hint_file >
+提示：双击目录进入，单击文件后点击“确认选择”，或双击文件直接选择。
+
+< fs.hint_any >
+提示：双击目录进入，可选择任意文件或目录。
+
+< recipe.modal_title >
+Recipe 配方管理与 YAML 导出
+
+< recipe.name_label >
+配方名称
+
+< recipe.name_placeholder >
+例如: microvascular_unet_baseline.yaml
+
+< recipe.save_btn >
+保存到 recipes/
+
+< recipe.yaml_label >
+YAML / 配置快照（可直接编辑、复制或下载）
+
+< recipe.refresh_snapshot >
+从当前表单重新生成
+
+< recipe.download_yaml >
+下载 .yaml
+
+< recipe.saved_list_label >
+已保存配方列表
+
+< recipe.empty_list >
+暂无已保存配方
+
+< recipe.toast_select_first >
+请先选择一个配方
+
+< recipe.toast_loaded >
+已加载配方: {name}
+
+< recipe.toast_opened_snapshot >
+已打开配方快照: {name}
+
+< recipe.toast_load_failed >
+加载配方失败: {msg}
+
+< recipe.toast_deleted >
+已删除配方: {name}
+
+< recipe.toast_delete_failed >
+删除失败: {msg}
+
+< recipe.toast_copied_yaml >
+已复制 YAML 配方
+
+< recipe.status_regenerated >
+已根据当前表单重新生成 YAML 快照
+
+< recipe.status_enter_name >
+请输入配方名称
+
+< recipe.status_saved >
+已保存: {name}
+
+< recipe.toast_saved >
+配方已保存: {name}
+
+< recipe.status_save_failed >
+保存失败: {msg}
+
+< recipe.toast_save_failed >
+保存失败: {msg}
+
+< viewer.run_log_title >
+运行日志 · {target}
+
+< viewer.no_log >
+(无日志输出)
+
+< viewer.csv_empty >
+CSV 文件为空
+
+< models.badge >
+资产
+
+< models.title >
+统一模型资产仓库
+
+< models.click_to_load >
+点击展开加载
+
+< models.desc >
+自动发现工作区中的训练权重（.ckpt / .pth / .pt）、架构/编码器元数据与一键复制路径
+
+< models.filter_placeholder >
+按名称 / 架构 / 编码器 / 路径过滤...
+
+< models.refresh >
+刷新模型列表
+
+< models.initial_hint >
+展开后自动扫描模型权重...
+
+< models.scanning >
+正在扫描模型资产...
+
+< models.count >
+{count} 个模型
+
+< models.empty_none >
+暂未发现 .ckpt、.pth 或 .pt 模型文件
+
+< models.empty_filtered >
+无匹配模型
+
+< models.col_engine >
+格式
+
+< models.col_name >
+模型 / 权重名
+
+< models.col_meta >
+架构 / 编码器 / 配置
+
+< models.col_size >
+大小
+
+< models.col_path >
+路径
+
+< models.col_actions >
+操作
+
+< models.copy_path >
+复制路径
+
+< models.copied_path >
+已复制模型路径
+
+< models.load_failed >
+加载模型失败: {msg}
+
+< outputs.badge >
+输出
+
+< outputs.title >
+输出目录与图像 / CSV 预览
+
+< outputs.desc >
+浏览分割输出目录，直接缩略图/灯箱预览图像（PNG/JPG/TIF/GIF）与 CSV 统计表格
+
+< outputs.path_placeholder >
+输出目录路径
+
+< outputs.go >
+刷新 / 前往
+
+< outputs.initial_hint >
+展开后加载输出目录...
+
+< outputs.thumbs_label >
+图像缩略图（点击放大预览）
+
+< outputs.close_preview >
+关闭预览
+
+< outputs.loading_file >
+正在加载文件内容...
+
+< outputs.truncated >
+... (已截断，请下载完整文件)
+
+< outputs.copied_path >
+已复制文件路径
+
+< history.badge >
+日志
+
+< history.title >
+运行历史记录
+
+< history.click_to_load >
+点击展开加载
+
+< history.desc >
+查看所有历史步骤与串联产线的执行状态、返回码及完整日志
+
+< history.hint >
+点击任意行的“查看日志”可打开完整终端输出
+
+< history.refresh >
+刷新历史
+
+< history.initial_hint >
+展开后加载运行记录...
+
+< history.loading >
+正在加载运行历史...
+
+< history.count >
+{count} 条记录
+
+< history.empty >
+暂无运行记录
+
+< history.col_id >
+Run ID
+
+< history.col_step >
+步骤 / 产线
+
+< history.col_status >
+状态
+
+< history.col_started >
+开始时间
+
+< history.col_rc >
+返回码
+
+< history.col_actions >
+操作
+
+< history.view_log >
+查看日志
+
+< history.stop >
+停止
+
+< history.read_log_failed >
+读取日志失败: {msg}
+
+< history.stop_sent >
+已发送停止信号: {id}
+
+< history.stop_failed >
+停止失败: {msg}
+
+< history.load_failed >
+加载运行历史失败: {msg}
+
+[EOF]

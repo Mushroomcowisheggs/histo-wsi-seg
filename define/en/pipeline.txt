@@ -1,0 +1,173 @@
+< stage.intro_fallback >
+This stage contains {count} runnable step(s)
+
+< stage.expand_all >
+Expand All
+
+< stage.collapse_all >
+Collapse All
+
+< stage.empty_steps >
+No runnable steps registered in this stage yet.
+
+< step.advanced_title >
+Advanced Parameters & Code Pass-through
+
+< step.advanced_meta_count >
+{count} advanced param(s) · 
+
+< step.advanced_meta_suffix >
+CLI / Env / Equivalent Command & YAML Snapshot
+
+< step.extra_args_label >
+Extra CLI / Hydra Arguments (extra_args)
+
+< step.extra_args_placeholder >
+e.g. ++trainer.max_epochs=50 --num_workers 4
+
+< step.extra_args_help >
+Appended directly to the target script CLI for full code-level control
+
+< step.env_label >
+Environment Variables (JSON / KEY=VALUE)
+
+< step.env_placeholder >
+CUDA_VISIBLE_DEVICES=0
+or {"CUDA_VISIBLE_DEVICES": "0"}
+
+< step.env_help >
+Supports one KEY=VALUE per line or a standard JSON object
+
+< step.preview_title >
+Equivalent Command & YAML Snapshot
+
+< step.preview_copy_cmd >
+Copy Command
+
+< step.preview_copy_yaml >
+Copy YAML
+
+< step.preview_initial >
+Expand this drawer to generate the equivalent command...
+
+< step.preview_loading >
+Generating command preview...
+
+< step.preview_empty >
+(empty command)
+
+< step.preview_failed >
+Preview failed: {msg}
+
+< step.copied_cmd >
+Command copied
+
+< step.copied_yaml >
+YAML snapshot copied
+
+< step.no_yaml >
+No extra YAML snapshot for this step
+
+< step.run >
+▶ Run Step
+
+< step.stop >
+⏹ Stop
+
+< step.terminal_title >
+▸ Live Terminal Log
+
+< step.terminal_not_run >
+Not started
+
+< step.terminal_waiting >
+Waiting to start...
+
+< step.terminal_copy >
+Copy Log
+
+< step.terminal_copied >
+Terminal log copied
+
+< step.log_submitting >
+[WebUI] Submitting run request...
+
+< step.log_stopping >
+[WebUI] Stop signal sent...
+
+< step.log_finished >
+[WebUI] Run finished: {status}{rc}
+
+< step.log_sse_disconnected >
+[WebUI] SSE log stream disconnected. Check Run History for status.
+
+< step.log_start_failed >
+[WebUI] Failed to start: {msg}
+
+< step.toast_stop_failed >
+Failed to stop run: {msg}
+
+< step.toast_start_failed >
+Failed to start step: {msg}
+
+< chain.badge >
+Chain
+
+< chain.title >
+One-Click Pipeline Chain
+
+< chain.preset_count >
+{count} preset chain(s)
+
+< chain.desc >
+Select inference and post-processing steps to execute sequentially using each step card's current parameters
+
+< chain.select_label >
+Select Pipeline Chain:
+
+< chain.jump_step >
+Locate Params
+
+< chain.run >
+▶ Run Chain
+
+< chain.stop >
+⏹ Stop Chain
+
+< chain.terminal_title >
+▸ Chain Live Log
+
+< chain.log_starting >
+[WebUI] Starting pipeline chain ({count} steps)...
+
+< chain.log_stopping >
+[WebUI] Stop signal sent for pipeline chain...
+
+< chain.log_finished >
+[WebUI] Pipeline chain finished: {status}{rc}
+
+< chain.log_sse_disconnected >
+[WebUI] SSE log stream disconnected.
+
+< chain.copied_log >
+Chain log copied
+
+< chain.toast_select_one >
+Please select at least one step
+
+< chain.toast_stop_failed >
+Stop failed: {msg}
+
+< chain.toast_start_failed >
+Failed to start chain: {msg}
+
+< chain.pill_prefix >
+Chain: {label}
+
+< schema.browse_title >
+Browse server file or directory
+
+< schema.select_field >
+Select {label}
+
+[EOF]
